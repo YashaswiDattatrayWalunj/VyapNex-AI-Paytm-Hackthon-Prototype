@@ -1,0 +1,10 @@
+{
+  "description": "Helps small and midsized merchants track sales and customer dues, explore financing insights, and act on AI-powered recommendations to grow their business.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
